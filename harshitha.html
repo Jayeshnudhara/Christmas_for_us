@@ -1,0 +1,516 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1b1015">
+
+    <title>The Little Things That Became Everything</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Great+Vibes&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="harshitha.css">
+</head>
+
+<body>
+
+    <!-- FILM GRAIN -->
+    <div class="film-grain"></div>
+
+    <!-- SCROLL PROGRESS -->
+    <div class="progress-track">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav class="cinema-nav">
+        <a href="index.html" class="back-link">← OUR LITTLE CHRISTMAS</a>
+        <span class="nav-label">A FILM ABOUT US · NO. 001</span>
+    </nav>
+
+    <!-- OPENING SCENE -->
+    <header class="opening-scene">
+
+        <div class="opening-content">
+
+            <p class="opening-label">A CHRISTMAS SPECIAL PRESENTATION</p>
+
+            <div class="reel-symbol">✦</div>
+
+            <p class="opening-small">SOME MOMENTS DESERVE TO BE REPLAYED</p>
+
+            <h1>
+                The Little Things
+                <span>That Became Everything</span>
+            </h1>
+
+            <div class="opening-divider">✧</div>
+
+            <p class="opening-description">
+                A collection of places, conversations,
+                laughter and moments worth keeping.
+            </p>
+
+            <p class="film-credit">STARRING YOU & ME</p>
+
+            <button class="start-film" id="startFilm">
+                BEGIN THE FILM <span>↓</span>
+            </button>
+
+        </div>
+
+        <div class="opening-bottom">
+            <span>35 MM</span>
+            <span>•</span>
+            <span>A STORY STILL UNFOLDING</span>
+            <span>•</span>
+            <span>FOREVER IN PROGRESS</span>
+        </div>
+
+    </header>
+
+
+    <!-- FILM JOURNEY -->
+    <main class="film-journey" id="filmJourney">
+
+        <!-- DECORATIVE FILM STRIP -->
+        
+        <div class="film-strip" id="filmStrip">
+
+            <div class="reel-spinner">✺</div>
+
+            <div class="film-perforations left-holes"></div>
+
+            <div class="film-reel-track" id="filmReelTrack">
+
+                <div class="film-frame active" data-frame="0">
+                    <span>001</span>
+                    <img src="assets/images/concert/concert-1.jpg" alt="Concert memory">
+                </div>
+
+                <div class="film-frame" data-frame="1">
+                    <span>002</span>
+                    <img src="assets/images/bakehouse/bakehouse-1.jpg" alt="Bakehouse memory">
+                </div>
+
+                <div class="film-frame" data-frame="2">
+                    <span>003</span>
+                    <img src="assets/images/valentines/valentines-1.jpg" alt="Valentine's Day memory">
+                </div>
+
+                <div class="film-frame" data-frame="3">
+                    <span>004</span>
+                    <img src="assets/images/icecream/icecream-1.jpg" alt="Ice cream memory">
+                </div>
+
+                <div class="film-frame thought-frame" data-frame="4">
+                    <span>005</span>
+                    <div>THE CONVERSATIONS</div>
+                </div>
+
+                <div class="film-frame" data-frame="5">
+                    <span>006</span>
+                    <img src="assets/images/other/memory-1.jpg" alt="Another memory">
+                </div>
+
+                <div class="film-frame final-film-frame" data-frame="6">
+                    <span>007</span>
+                    <div>TO BE CONTINUED ♡</div>
+                </div>
+
+            </div>
+
+            <div class="film-perforations right-holes"></div>
+
+        </div>
+
+
+        <!-- SCENE 01 -->
+        <section class="memory-scene scene-one reveal">
+
+            <div class="scene-heading">
+                <span class="scene-number">SCENE 01</span>
+                <span class="scene-category">THE BEGINNING OF MANY FIRSTS</span>
+            </div>
+
+            <h2>Firsts worth remembering.</h2>
+
+            <p class="scene-intro">
+                Some places become special not because of
+                where they are, but because of who was there.
+            </p>
+
+            <div class="photo-frame wide-frame">
+                <img
+                    src="assets/images/concert/concert-1.jpg"
+                    alt="A memory from our first concert together"
+                    class="memory-photo"
+                    data-caption="Our first concert together. One of those experiences I'll always remember."
+                >
+                <span class="photo-label">FRAME 001 · THE CONCERT</span>
+            </div>
+
+            <p class="photo-caption">
+                The first concert. The music, the atmosphere,
+                and having you there.
+            </p>
+
+        </section>
+
+
+        <!-- SCENE 02 -->
+        <section class="memory-scene scene-two reveal">
+
+            <div class="scene-heading">
+                <span class="scene-number">SCENE 02</span>
+                <span class="scene-category">BAKEHOUSE DIARIES</span>
+            </div>
+
+            <h2>A table for two.</h2>
+
+            <p class="scene-intro">
+                Little cafe visits that somehow became
+                memories worth keeping.
+            </p>
+
+            <div class="photo-pair">
+
+                <div class="photo-frame tilted-left">
+                    <img
+                        src="assets/images/bakehouse/bakehouse-1.jpg"
+                        alt="A Bakehouse memory"
+                        class="memory-photo"
+                        data-caption="One of our Bakehouse memories. ♡"
+                    >
+                    <span class="photo-label">FRAME 002</span>
+                </div>
+
+                <div class="photo-frame tilted-right">
+                    <img
+                        src="assets/images/bakehouse/bakehouse-2.jpg"
+                        alt="Another Bakehouse memory"
+                        class="memory-photo"
+                        data-caption="Another little moment worth saving."
+                    >
+                    <span class="photo-label">FRAME 003</span>
+                </div>
+
+            </div>
+
+            <p class="photo-caption">
+                Not every memory needs a grand occasion.
+                Sometimes it's just a cafe and good company.
+            </p>
+
+        </section>
+
+
+        <!-- SCENE 03 -->
+        <section class="memory-scene scene-three reveal">
+
+            <div class="scene-heading">
+                <span class="scene-number">SCENE 03</span>
+                <span class="scene-category">A VALENTINE'S DAY CHAPTER</span>
+            </div>
+
+            <h2>A day of its own.</h2>
+
+            <p class="scene-intro">
+                Valentine's Day at Bakehouse.
+                A little chapter that deserves its own frame.
+            </p>
+
+            <div class="valentine-frame">
+
+                <div class="valentine-inner">
+
+                    <span class="valentine-symbol">♡</span>
+
+                    <div class="photo-frame valentine-photo">
+                        <img
+                            src="assets/images/valentines/valentines-1.jpg"
+                            alt="Our Valentine's Day memory"
+                            class="memory-photo"
+                            data-caption="Valentine's Day at Bakehouse. A lovely little memory."
+                        >
+                    </div>
+
+                    <p class="valentine-caption">
+                        A LITTLE DAY, A LOVELY MEMORY.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SCENE 04 -->
+        <section class="memory-scene scene-four reveal">
+
+            <div class="scene-heading">
+                <span class="scene-number">SCENE 04</span>
+                <span class="scene-category">SWEET LITTLE DETOURS</span>
+            </div>
+
+            <h2>Life is sweeter with ice cream.</h2>
+
+            <p class="scene-intro">
+                The spontaneous outings, little adventures
+                and moments that didn't need a reason.
+            </p>
+
+            <div class="photo-frame wide-frame">
+                <img
+                    src="assets/images/icecream/icecream-1.jpg"
+                    alt="Our ice cream outing"
+                    class="memory-photo"
+                    data-caption="A sweet little detour with you."
+                >
+                <span class="photo-label">FRAME 004 · THE ICE CREAM DATE</span>
+            </div>
+
+            <p class="photo-caption">
+                More little adventures, please.
+            </p>
+
+        </section>
+
+
+        <!-- SCENE 05 -->
+        <section class="thought-scene reveal">
+
+            <span class="scene-number">A DIFFERENT KIND OF SCENE</span>
+
+            <div class="thought-decoration">“</div>
+
+            <h2>Between philosophy<br>and overthinking.</h2>
+
+            <p class="thought-text">
+                Some conversations are impossible to photograph.
+
+                The random theories, the deep questions,
+                the things we research, the things we wonder
+                about, and the conversations that somehow
+                go on forever.
+
+                I think those moments deserve a place here too.
+            </p>
+
+            <div class="thought-divider">✧</div>
+
+            <p class="thought-ending">
+                Here's to never running out of things to think about.
+            </p>
+
+        </section>
+
+
+        <!-- SCENE 06 -->
+        <section class="memory-scene scene-six reveal">
+
+            <div class="scene-heading">
+                <span class="scene-number">SCENE 06</span>
+                <span class="scene-category">THE LITTLE DETAILS</span>
+            </div>
+
+            <h2>Things that make you, you.</h2>
+
+            <div class="details-grid">
+
+                <div class="detail-card">
+                    <span>01</span>
+                    <p>The way you care for people.</p>
+                </div>
+
+                <div class="detail-card">
+                    <span>02</span>
+                    <p>Your wonderfully curious mind.</p>
+                </div>
+
+                <div class="detail-card">
+                    <span>03</span>
+                    <p>The depth with which you feel things.</p>
+                </div>
+
+                <div class="detail-card">
+                    <span>04</span>
+                    <p>All the little thoughts happening in your head.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PHOTO GALLERY -->
+        <section class="gallery-scene reveal">
+
+            <div class="scene-heading">
+                <span class="scene-number">THE ARCHIVE</span>
+                <span class="scene-category">UNRELEASED FOOTAGE</span>
+            </div>
+
+            <h2>And the camera kept rolling.</h2>
+
+            <p class="scene-intro">
+                A few more frames from our little collection.
+                Click on a photograph to take a closer look.
+            </p>
+
+            <div class="gallery-grid">
+
+                <div class="gallery-item">
+                    <img
+                        src="assets/images/other/memory-1.jpg"
+                        alt="A friendship memory"
+                        class="memory-photo"
+                        data-caption="A little moment from our story."
+                    >
+                </div>
+
+                <div class="gallery-item">
+                    <img
+                        src="assets/images/other/memory-2.jpg"
+                        alt="Another friendship memory"
+                        class="memory-photo"
+                        data-caption="One more for the collection."
+                    >
+                </div>
+
+                <div class="gallery-item">
+                    <img
+                        src="assets/images/other/memory-3.jpg"
+                        alt="Another friendship memory"
+                        class="memory-photo"
+                        data-caption="A memory worth keeping."
+                    >
+                </div>
+
+                <div class="gallery-item">
+                    <img
+                        src="assets/images/other/memory-4.jpg"
+                        alt="Another friendship memory"
+                        class="memory-photo"
+                        data-caption="And another little scene."
+                    >
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FINAL LETTER -->
+        <section class="final-scene reveal">
+
+            <div class="final-film-mark">THE FINAL SCENE</div>
+
+            <div class="letter-container">
+
+                <p class="letter-date">DECEMBER 25 · A LITTLE CHRISTMAS LETTER</p>
+
+                <h2>Before the credits roll...</h2>
+
+                <div class="letter-divider">✧</div>
+
+                <div class="letter-content">
+
+                    <p>My Forever Love,</p>
+
+                    <p>
+                        I don't think we realise how many little
+                        moments eventually become memories we
+                        want to keep forever.
+                    </p>
+
+                    <p>
+                        From concerts and cafe visits to ice cream
+                        outings and all those conversations that
+                        take us down unexpected rabbit holes,
+                        I'm glad I've got to experience these
+                        little things with you.
+                    </p>
+
+                    <p>
+                        I hope we keep collecting moments,
+                        asking questions, laughing ridiculously
+                        hard and making memories we haven't
+                        even imagined yet.
+                    </p>
+                    <p>
+                        I want to keep discussing our existence,
+                        a little research topics, neuroscience, manifestation
+                        and a lot more things with you.
+                    </p>
+                    <p>
+                        I know that both of us will be okay in our life so you can always relax.
+                    </p>
+
+                    <p>
+                        Thank you for being a part of my story.
+                    </p>
+
+                    <p class="letter-signature">
+                        With love, always ♡
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- END CREDITS -->
+        <section class="end-credits reveal">
+
+            <p class="credits-label">AND THAT'S A WRAP...</p>
+
+            <h2>To be continued<span>.</span></h2>
+
+            <div class="credits-divider">✦</div>
+
+            <p>DIRECTED BY LIFE</p>
+            <p>STARRING TWO VERY DIFFERENT THINKERS</p>
+            <p>FEATURING COUNTLESS UNPLANNED MOMENTS</p>
+
+            <div class="credits-bottom">
+                <span>NO END DATE</span>
+                <span>♡</span>
+                <span>MORE MEMORIES AHEAD</span>
+            </div>
+
+            <p class="merry-christmas">Merry Christmas, you. ♡</p>
+
+            <a href="index.html" class="return-link">
+                RETURN TO THE CHRISTMAS PAGE
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- PHOTO LIGHTBOX -->
+    <div class="lightbox" id="lightbox">
+
+        <button class="lightbox-close" id="lightboxClose"
+            aria-label="Close photograph">×</button>
+
+        <img src="" alt="" id="lightboxImage">
+
+        <p id="lightboxCaption"></p>
+
+    </div>
+
+
+    <script src="harshitha.js"></script>
+
+</body>
+</html>

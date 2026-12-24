@@ -1,0 +1,504 @@
+
+:root {
+    --forest: #14251d;
+    --forest-light: #20372a;
+    --forest-dark: #0d1913;
+    --burgundy: #742f3c;
+    --gold: #c6a66b;
+    --gold-light: #e4cc98;
+    --cream: #f2e9d8;
+    --muted: #b9ad96;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--forest);
+    color: var(--cream);
+    font-family: 'Cormorant Garamond', serif;
+    overflow-x: hidden;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+.page-wrapper {
+    width: 100%;
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 50% 15%, rgba(53, 79, 57, 0.35), transparent 55%),
+        var(--forest);
+}
+
+/* SNOW */
+
+.snow-container {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 10;
+    overflow: hidden;
+}
+
+.snowflake {
+    position: absolute;
+    top: -20px;
+    color: rgba(255, 255, 255, 0.65);
+    animation: snowfall linear infinite;
+    pointer-events: none;
+}
+
+@keyframes snowfall {
+    to {
+        transform: translateY(110vh) translateX(35px);
+    }
+}
+
+/* HEADER */
+
+.header {
+    text-align: center;
+    padding: 35px 20px 0;
+}
+
+.header-ornament {
+    color: var(--gold);
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.header-label,
+.eyebrow {
+    font-family: 'Playfair Display', serif;
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: var(--gold);
+}
+
+.header-line {
+    width: 100px;
+    height: 1px;
+    background: var(--gold);
+    margin: 17px auto;
+    opacity: 0.5;
+}
+
+/* HERO */
+
+.hero {
+    text-align: center;
+    padding: 100px 20px 105px;
+    max-width: 850px;
+    margin: auto;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(55px, 9vw, 105px);
+    line-height: 0.98;
+    font-weight: 500;
+    margin: 25px 0;
+    letter-spacing: -3px;
+}
+
+.hero h1 span {
+    display: block;
+    color: var(--gold-light);
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(75px, 12vw, 130px);
+    font-weight: 400;
+    letter-spacing: 0;
+    margin-top: 5px;
+}
+
+.gold-divider {
+    color: var(--gold);
+    font-size: 24px;
+    margin: 30px 0;
+}
+
+.hero-description {
+    max-width: 460px;
+    margin: auto;
+    font-size: 22px;
+    line-height: 1.6;
+    color: #d5c9b6;
+}
+
+.handwritten {
+    font-family: 'Great Vibes', cursive;
+    font-size: 31px;
+    color: var(--gold-light);
+    margin-top: 22px;
+}
+
+.discover-button {
+    display: inline-block;
+    text-decoration: none;
+    color: var(--cream);
+    border: 1px solid var(--gold);
+    padding: 15px 28px;
+    margin-top: 45px;
+    font-family: 'Playfair Display', serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+    transition: all 0.3s ease;
+}
+
+.discover-button span {
+    color: var(--gold);
+    margin-left: 12px;
+}
+
+.discover-button:hover {
+    background: var(--gold);
+    color: var(--forest-dark);
+}
+
+/* DIVIDER */
+
+.section-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    padding: 0 25px;
+    color: var(--gold);
+    font-size: 25px;
+}
+
+.section-divider div {
+    width: min(250px, 35vw);
+    height: 1px;
+    background: var(--gold);
+    opacity: 0.4;
+}
+
+/* GIFTS SECTION */
+
+.gifts-section {
+    padding: 90px 25px 100px;
+    max-width: 1050px;
+    margin: auto;
+    text-align: center;
+}
+
+.gifts-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 5vw, 48px);
+    font-weight: 500;
+    margin: 20px 0 12px;
+}
+
+.section-description {
+    font-size: 19px;
+    color: var(--muted);
+    margin-bottom: 55px;
+}
+
+.gift-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.gift-card {
+    position: relative;
+    min-height: 245px;
+    padding: 30px 15px;
+    background: linear-gradient(145deg, #20372a, #17281f);
+    border: 1px solid rgba(198, 166, 107, 0.35);
+    color: var(--cream);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.35s ease;
+    overflow: hidden;
+}
+
+.gift-card::before {
+    content: "";
+    position: absolute;
+    inset: 8px;
+    border: 1px solid rgba(198, 166, 107, 0.13);
+    pointer-events: none;
+}
+
+.gift-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--gold);
+    background: linear-gradient(145deg, #294533, #1c3024);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.gift-number {
+    position: absolute;
+    top: 19px;
+    left: 20px;
+    font-family: 'Playfair Display', serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: var(--gold);
+}
+
+.gift-icon {
+    font-size: 37px;
+    margin-bottom: 15px;
+    transition: transform 0.3s ease;
+}
+
+.gift-card:hover .gift-icon {
+    transform: scale(1.15) rotate(-5deg);
+}
+
+.gift-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    color: var(--gold-light);
+}
+
+.gift-caption {
+    font-size: 16px;
+    color: var(--muted);
+    margin-top: 7px;
+}
+
+.gift-open {
+    font-family: 'Playfair Display', serif;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: var(--gold);
+    margin-top: 22px;
+}
+
+/* CLOSING SECTION */
+
+.closing-section {
+    text-align: center;
+    padding: 70px 20px 90px;
+    background: rgba(0, 0, 0, 0.12);
+}
+
+.closing-ornament,
+.closing-star {
+    color: var(--gold);
+    font-size: 25px;
+}
+
+.closing-quote {
+    max-width: 580px;
+    margin: 25px auto;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(25px, 4vw, 36px);
+    line-height: 1.4;
+    color: var(--gold-light);
+}
+
+.closing-note {
+    max-width: 430px;
+    margin: auto;
+    font-size: 19px;
+    line-height: 1.5;
+    color: var(--muted);
+}
+
+.closing-star {
+    margin-top: 30px;
+}
+
+/* FOOTER */
+
+.footer {
+    text-align: center;
+    padding: 30px 15px 40px;
+    border-top: 1px solid rgba(198, 166, 107, 0.2);
+}
+
+.footer p {
+    font-family: 'Playfair Display', serif;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: var(--gold);
+}
+
+.footer span {
+    display: block;
+    margin-top: 13px;
+    font-family: 'Great Vibes', cursive;
+    font-size: 27px;
+    color: var(--gold-light);
+}
+
+/* PASSWORD MODAL */
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(5, 12, 8, 0.83);
+    backdrop-filter: blur(7px);
+    z-index: 20;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s ease;
+}
+
+.modal-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.password-modal {
+    position: relative;
+    width: 100%;
+    max-width: 430px;
+    background: #eee4d1;
+    color: #253326;
+    padding: 55px 35px 45px;
+    text-align: center;
+    border: 1px solid var(--gold);
+    outline: 1px solid rgba(198, 166, 107, 0.5);
+    outline-offset: -9px;
+    transform: translateY(15px);
+    transition: 0.3s ease;
+}
+
+.modal-overlay.active .password-modal {
+    transform: translateY(0);
+}
+
+.close-modal {
+    position: absolute;
+    top: 12px;
+    right: 19px;
+    border: none;
+    background: transparent;
+    color: #4c5548;
+    font-size: 29px;
+    cursor: pointer;
+}
+
+.modal-decoration {
+    font-size: 27px;
+    color: #9b7740;
+    margin-bottom: 18px;
+}
+
+.password-modal .eyebrow {
+    color: #896c3d;
+}
+
+.password-modal h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 500;
+    margin: 18px 0;
+}
+
+.modal-description {
+    font-size: 18px;
+    line-height: 1.5;
+    color: #65705f;
+    margin-bottom: 25px;
+}
+
+.password-modal input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #b9aa8c;
+    background: #f7f1e7;
+    color: #253326;
+    text-align: center;
+    outline: none;
+    font-size: 17px;
+}
+
+.password-modal input:focus {
+    border-color: #896c3d;
+}
+
+.unlock-button {
+    width: 100%;
+    margin-top: 13px;
+    padding: 15px;
+    background: #263a2b;
+    border: 1px solid #263a2b;
+    color: var(--cream);
+    font-family: 'Playfair Display', serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.unlock-button:hover {
+    background: #405b43;
+}
+
+.modal-message {
+    font-family: 'Great Vibes', cursive;
+    font-size: 24px;
+    color: #896c3d;
+    margin-top: 22px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .hero {
+        padding: 75px 20px 80px;
+    }
+
+    .gift-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+    .gift-card {
+        min-height: 215px;
+        padding: 25px 10px;
+    }
+
+    .gift-name {
+        font-size: 19px;
+    }
+
+    .gift-caption {
+        font-size: 14px;
+    }
+
+    .gifts-section {
+        padding: 70px 18px;
+    }
+
+    .section-description {
+        margin-bottom: 35px;
+    }
+}
+
+@media (max-width: 380px) {
+    .gift-grid {
+        grid-template-columns: 1fr;
+    }
+}
